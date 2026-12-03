@@ -1,11 +1,11 @@
 {
   "format": "anteikuHUD-marks-catalog",
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-12-03",
   "groups": [
     {
-      "id": "sokrovischa",
-      "name": "Сокровища",
+      "id": "20261203_1514",
+      "name": "20261203 1514",
       "markers": [
         {
           "map": 301,
@@ -476,6 +476,15 @@
           "author": "ЮвиК"
         },
         {
+          "map": 222,
+          "name": "Сокровище: Побережье",
+          "type": "item",
+          "x": 45.76,
+          "y": 16.88,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
           "map": 92,
           "name": "Сокровище: Башня - цокольный этаж",
           "type": "item",
@@ -521,6 +530,14 @@
           "type": "item",
           "x": 52.09,
           "y": 21.57,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 167,
+          "name": "Сокровище: Замерзшее Озеро",
+          "type": "item",
+          "x": 16.16,
+          "y": 59.69,
           "icon": "icons/world/treasure.png"
         },
         {
@@ -788,6 +805,14 @@
           "icon": "icons/world/treasure.png"
         },
         {
+          "map": 57,
+          "name": "Сокровище: Медвежья пещера",
+          "type": "item",
+          "x": 73.05,
+          "y": 37.76,
+          "icon": "icons/world/treasure.png"
+        },
+        {
           "map": 58,
           "name": "Сокровище: Волчья пещера",
           "type": "item",
@@ -972,6 +997,23 @@
           "icon": "icons/world/treasure.png"
         },
         {
+          "map": 267,
+          "name": "Сокровище: Беирн",
+          "type": "item",
+          "x": 47.9,
+          "y": 55.18,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 267,
+          "name": "Сокровище: Беирн",
+          "type": "item",
+          "x": 72.41,
+          "y": 28.37,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
           "map": 272,
           "name": "Сокровище: Дом травницы",
           "type": "item",
@@ -1042,6 +1084,15 @@
           "x": 87.9,
           "y": 71.77,
           "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 279,
+          "name": "Сокровище: Склон",
+          "type": "item",
+          "x": 32.05,
+          "y": 70.59,
+          "icon": "icons/world/treasure.png",
+          "author": "Veterаn"
         },
         {
           "map": 306,
@@ -1250,6 +1301,136 @@
           "x": 16.64,
           "y": 54.77,
           "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 53,
+          "name": "Сокровище: Маленькая пещера",
+          "type": "item",
+          "x": 77.19,
+          "y": 32.82,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 71,
+          "name": "Сокровище: Дыра",
+          "type": "item",
+          "x": 67.11,
+          "y": 76.9,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 152,
+          "name": "Сокровище: Имперский Пост",
+          "type": "item",
+          "x": 21.96,
+          "y": 65.17,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 182,
+          "name": "Сокровище: Внутренний двор Харблуда",
+          "type": "item",
+          "x": 57.52,
+          "y": 36.3,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 187,
+          "name": "Сокровище: Тюрьма Ангвальф - Хтага",
+          "type": "item",
+          "x": 57.77,
+          "y": 51.98,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 188,
+          "name": "Сокровище: Заброшенная башня",
+          "type": "item",
+          "x": 71.08,
+          "y": 42.68,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 189,
+          "name": "Сокровище: Заброшенная башня",
+          "type": "item",
+          "x": 59.11,
+          "y": 34.25,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 318,
+          "name": "Сокровище: Арсенал",
+          "type": "item",
+          "x": 22.18,
+          "y": 85.45,
+          "icon": "icons/world/treasure.png"
+        },
+        {
+          "map": 347,
+          "name": "Сокровище: Колдская мастерская",
+          "type": "item",
+          "x": 79.43,
+          "y": 65.89,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 364,
+          "name": "Сокровище: Забытый коридор",
+          "type": "item",
+          "x": 30.25,
+          "y": 36.93,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 369,
+          "name": "Сокровище: Город Тарула",
+          "type": "item",
+          "x": 29.79,
+          "y": 20.03,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 369,
+          "name": "Сокровище: Город Тарула",
+          "type": "item",
+          "x": 66.46,
+          "y": 50.56,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 369,
+          "name": "Сокровище: Город Тарула",
+          "type": "item",
+          "x": 70.09,
+          "y": 26.12,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 369,
+          "name": "Сокровище: Город Тарула",
+          "type": "item",
+          "x": 60.24,
+          "y": 25.1,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
+        },
+        {
+          "map": 424,
+          "name": "Сокровище: Пустошь Хвара",
+          "type": "item",
+          "x": 61.62,
+          "y": 58.7,
+          "icon": "icons/world/treasure.png",
+          "author": "VesperBorea"
         }
       ]
     }
