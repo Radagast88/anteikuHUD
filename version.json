@@ -1,9 +1,9 @@
 {
-  "version": "4.7.2",
-  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.2",
+  "version": "4.7.3",
+  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.3",
   "downloadUrl": "https://github.com/Radagast88/anteikuHUD/releases/latest/download/anteikuHUD_setup.exe",
-  "notes": "- Fixed a bug where only one notification was shown when several drifts leveled up at the same time.\n- Analytics - Boss fees: fixed the display of items that are not part of the entry payment.\n- \"Notification palette\" renamed to \"Notification palette and display\". Now, besides choosing a color for a category, you can hide that category from notifications completely.",
-  "notes_ru": "- Исправлена ошибка, при которой, если несколько дрифов получали уровень одновременно, отображалось лишь 1 уведомление.\n- Аналитика - Плата за боссов - исправлена ошибка с отображением предметов, не входящих в плату.\n- «Палитра уведомлений» переименована в «Палитра и отображение уведомлений». Теперь помимо выбора цвета для той или иной категории можно эту категорию полностью скрыть из уведомлений.",
-  "notes_en": "- Fixed a bug where only one notification was shown when several drifts leveled up at the same time.\n- Analytics - Boss fees: fixed the display of items that are not part of the entry payment.\n- \"Notification palette\" renamed to \"Notification palette and display\". Now, besides choosing a color for a category, you can hide that category from notifications completely.",
-  "notes_pl": "- Naprawiono błąd, przez który przy jednoczesnym awansie kilku dryfów wyświetlało się tylko jedno powiadomienie.\n- Analiza - Opłata za bossy: naprawiono wyświetlanie przedmiotów, które nie wchodzą w opłatę za wejście.\n- „Paleta powiadomień” została przemianowana na „Paleta i wyświetlanie powiadomień”. Teraz oprócz wyboru koloru dla danej kategorii można całkowicie ukryć tę kategorię z powiadomień."
+  "notes": "",
+  "notes_ru": "",
+  "notes_en": "",
+  "notes_pl": ""
 }
