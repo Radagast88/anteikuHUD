@@ -1,6 +1,6 @@
 {
-  "version": "4.7.3",
-  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.3",
+  "version": "4.7.4",
+  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.4",
   "downloadUrl": "https://github.com/Radagast88/anteikuHUD/releases/latest/download/anteikuHUD_setup.exe",
   "notes": "- New item valuation system in Storage.\n- Added a new \"For sale\" mark: items with this mark are moved to a special \"For sale\" tab in Storage.",
   "notes_ru": "- Новая система расценки предметов в Хранилище.\n- Добавлена новая метка «На продажу»: предметы с этой меткой перемещаются в хранилище в специальную вкладку «На продажу».",
