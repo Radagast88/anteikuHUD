@@ -1,9 +1,9 @@
 {
-  "version": "4.7.7",
-  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.7",
+  "version": "4.7.8",
+  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.8",
   "downloadUrl": "https://github.com/Radagast88/anteikuHUD/releases/latest/download/anteikuHUD_setup.exe",
-  "notes": "- Новое окно Баффы. Отображение активных баффов и их таймеров. Доступна расширеная настройка уведомлений по баффам.\n- Цели теперь подключаются из раздела Рейтинг, кнопки перенесены в шапку раздела.\n- Различные исправления и оптимизация.",
-  "notes_ru": "- Новое окно Баффы. Отображение активных баффов и их таймеров. Доступна расширеная настройка уведомлений по баффам.\n- Цели теперь подключаются из раздела Рейтинг, кнопки перенесены в шапку раздела.\n- Различные исправления и оптимизация.",
-  "notes_en": "- New Buffs window. Displays active buffs and their timers. Advanced buff notification settings are available.\n- Goals can now be set from the Rating section; the buttons have been moved to the section header.\n- Various fixes and optimizations.",
-  "notes_pl": "- Nowe okno Buffy. Wyświetla aktywne buffy i ich liczniki. Dostępna jest rozszerzona konfiguracja powiadomień buffów.\n- Cele można teraz ustawiać z poziomu sekcji Rating; przyciski zostały przeniesione do nagłówka sekcji.\n- Różne poprawki i optymalizacje."
+  "notes": "- Исправлена ошибка с отображением окна баффов.\n- Исправлена ошибка с нормальным отображением иконок классов в окне боя.\n- Исправлена ошибка отображения баланса на арене.",
+  "notes_ru": "- Исправлена ошибка с отображением окна баффов.\n- Исправлена ошибка с нормальным отображением иконок классов в окне боя.\n- Исправлена ошибка отображения баланса на арене.",
+  "notes_en": "- Fixed a bug with the display of the Buffs window.\n- Fixed incorrect display of class icons in the battle window.\n- Fixed a bug with the arena balance display.",
+  "notes_pl": "- Poprawiono błąd z wyświetlaniem okna buffów.\n- Poprawiono błąd z prawidłowym wyświetlaniem ikon klas w oknie walki.\n- Poprawiono błąd wyświetlania salda na arenie."
 }
