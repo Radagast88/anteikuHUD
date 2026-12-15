@@ -1,9 +1,9 @@
 {
-  "version": "4.7.8",
-  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.8",
+  "version": "4.7.9",
+  "url": "https://github.com/Radagast88/anteikuHUD/releases/tag/v4.7.9",
   "downloadUrl": "https://github.com/Radagast88/anteikuHUD/releases/latest/download/anteikuHUD_setup.exe",
-  "notes": "- Исправлена ошибка с отображением окна баффов.\n- Исправлена ошибка с нормальным отображением иконок классов в окне боя.\n- Исправлена ошибка отображения баланса на арене.",
-  "notes_ru": "- Исправлена ошибка с отображением окна баффов.\n- Исправлена ошибка с нормальным отображением иконок классов в окне боя.\n- Исправлена ошибка отображения баланса на арене.",
-  "notes_en": "- Fixed a bug with the display of the Buffs window.\n- Fixed incorrect display of class icons in the battle window.\n- Fixed a bug with the arena balance display.",
-  "notes_pl": "- Poprawiono błąd z wyświetlaniem okna buffów.\n- Poprawiono błąd z prawidłowym wyświetlaniem ikon klas w oknie walki.\n- Poprawiono błąd wyświetlania salda na arenie."
+  "notes": "- Обновлён и дополнён раздел \"Инстансы за сессию\".\n- Главное меню — Экран — \"Уведомления своего персонажа\": включает отображение уведомлений своего персонажа в окне боя.",
+  "notes_ru": "- Обновлён и дополнён раздел \"Инстансы за сессию\".\n- Главное меню — Экран — \"Уведомления своего персонажа\": включает отображение уведомлений своего персонажа в окне боя.",
+  "notes_en": "- Updated and expanded the \"Instances for session\" section.\n- Main menu — Display — \"Own character notifications\": enables display of your character's notifications in the battle window.",
+  "notes_pl": "- Zaktualizowano i uzupełniono sekcję \"Instancje za sesję\".\n- Menu główne — Ekran — \"Powiadomienia własnej postaci\": włącza wyświetlanie powiadomień własnej postaci w oknie walki."
 }
